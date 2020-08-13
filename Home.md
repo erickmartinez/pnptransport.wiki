@@ -5,4 +5,4 @@ This repository provide source code to simulate the movement of charged through 
 The model solves the coupled Poisson-Nernst-Planck system of equations in the SiNx layer (ARC) of the device and a pure diffusion system in the silicon emitter, where it is assumed that the electric field is negligible due to the large concentration of carriers. 
 
 Due to the discontinuity in both, the equilibrium concentration and the the diffusion coefficient of Na in both layers, segregation can not be neglected. This is introduced by a first order kinetics segregation flux between the SiNx and the n+ emitter:
-<img src="https://render.githubusercontent.com/render/math?math=C_{SiN}(x=x_L) - \frac{C_{Si}(x=x_L)}{m}\right]">
+<img src="https://render.githubusercontent.com/render/math?math=J = h\left[C_{SiN}(x=x_L) - \frac{C_{Si}(x=x_L)}{m}\right]">
